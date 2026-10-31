@@ -4,7 +4,7 @@ A small 3D engine with a Python API for the Alia Pad handheld · Alia Pad 掌机
 
 | Version · 版本 | 中文 | English |
 |---|---|---|
-| **v0.3** (v0.3.0, latest · 最新) | [开始](v0.3-zh-Getting-Started) | [Start here](v0.3-en-Getting-Started) |
+| **v0.3** (v0.3.1, latest · 最新) | [开始](v0.3-zh-Getting-Started) | [Start here](v0.3-en-Getting-Started) |
 | v0.2 (v0.2.1) | [开始](v0.2-zh-Getting-Started) | [Start here](v0.2-en-Getting-Started) |
 
 Each released version has its own pages, so the docs always match the engine you installed (`alia --version`). The engine's source and its unreleased changes: [github.com/NU-Hachimi/alia-engine](https://github.com/NU-Hachimi/alia-engine).
