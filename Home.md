@@ -7,9 +7,16 @@ A small 3D engine with a Python API for the Alia Pad handheld · Alia Pad 掌机
 | **v0.3** (v0.3.1, latest · 最新) | [开始](v0.3-zh-Getting-Started) | [Start here](v0.3-en-Getting-Started) |
 | v0.2 (v0.2.1) | [开始](v0.2-zh-Getting-Started) | [Start here](v0.2-en-Getting-Started) |
 
-Each released version has its own pages, so the docs always match the engine you installed (`alia --version`). The engine's source and its unreleased changes: [github.com/NU-Hachimi/alia-engine](https://github.com/NU-Hachimi/alia-engine).
+Each minor version (0.2, 0.3...) has its own pages, so the docs match the engine you installed (`alia --version`); a patch release (0.3.1, 0.3.2...) updates its minor version's pages, and what it changed is listed under that version below. The engine's source and its unreleased changes: [github.com/NU-Hachimi/alia-engine](https://github.com/NU-Hachimi/alia-engine).
 
-每个发布的版本有自己的一套页面，和你装的引擎版本（`alia --version`）对得上。源码和还没发布的改动在 [github.com/NU-Hachimi/alia-engine](https://github.com/NU-Hachimi/alia-engine)。
+每个次版本（0.2、0.3……）有自己的一套页面，和你装的引擎版本（`alia --version`）对得上；补丁版本（0.3.1、0.3.2……）更新所属次版本的页面，改了什么列在下面那个版本里。源码和还没发布的改动在 [github.com/NU-Hachimi/alia-engine](https://github.com/NU-Hachimi/alia-engine)。
+
+## v0.3 的更新 · Changes in v0.3
+
+- **v0.3.1**：游戏、测试和工具都在 Alia Pad 的运行时镜像里运行，电脑上只要 Docker：`alia run` 就是模拟器（`--sim` 去掉了），`alia test`、`alia exec` 也在镜像里，打包在镜像里，不再需要电脑上的 Python 3.13、SDL3、`.venv`。改了的页面：[开始做一个游戏](v0.3-zh-Getting-Started)、[游戏项目和 alia 工具](v0.3-zh-Projects-and-alia)、[主循环和 Engine](v0.3-zh-API-Loop-and-Engine)（键盘）、[快速开始](v0.3-zh-API-Quick-Start)、[示例游戏](v0.3-zh-Sample-Game)。
+  Games, tests and tools all run in the Alia Pad runtime image, and the PC only needs Docker: `alia run` is the simulator (`--sim` is gone), `alia test` and `alia exec` run in the image too, packing happens in the image, and the PC no longer needs Python 3.13, SDL3 or a `.venv`. Changed pages: [Getting started](v0.3-en-Getting-Started), [Game projects and the alia tool](v0.3-en-Projects-and-alia), [The loop and the Engine](v0.3-en-API-Loop-and-Engine) (keyboard), [Quick start](v0.3-en-API-Quick-Start), [The sample game](v0.3-en-Sample-Game).
+- **v0.3.0**：PC 上的键位和声音规则来自 Alia Pad 的 SDK，`alia run --sim`，编辑器补全（`alia_engine.pyi`）。
+  The key layout and sound rules on PC come from the Alia Pad SDK; `alia run --sim`; editor completion (`alia_engine.pyi`).
 
 ## v0.3 · 中文
 
