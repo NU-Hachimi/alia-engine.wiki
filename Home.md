@@ -4,7 +4,7 @@ A small 3D engine with a Python API for the Alia Pad handheld · Alia Pad 掌机
 
 | Version · 版本 | 中文 | English |
 |---|---|---|
-| **v0.3** (v0.3.1, latest · 最新) | [开始](v0.3-zh-Getting-Started) | [Start here](v0.3-en-Getting-Started) |
+| **v0.3** (v0.3.2, latest · 最新) | [开始](v0.3-zh-Getting-Started) | [Start here](v0.3-en-Getting-Started) |
 | v0.2 (v0.2.1) | [开始](v0.2-zh-Getting-Started) | [Start here](v0.2-en-Getting-Started) |
 
 Each minor version (0.2, 0.3...) has its own pages, so the docs match the engine you installed (`alia --version`); a patch release (0.3.1, 0.3.2...) updates its minor version's pages, and what it changed is listed under that version below. The engine's source and its unreleased changes: [github.com/NU-Hachimi/alia-engine](https://github.com/NU-Hachimi/alia-engine).
@@ -13,6 +13,8 @@ Each minor version (0.2, 0.3...) has its own pages, so the docs match the engine
 
 ## v0.3 的更新 · Changes in v0.3
 
+- **v0.3.2**：修了 Windows 上的问题：`alia new` 生成的文件总是 UTF-8（以前按系统编码写，中文或英文 Windows 上运行时报语法错误）；有卡带美术的项目（`[art]`）`alia run` 时第一次生成美术，之后复用；Windows 上建环境用 `py -3.13 -m venv`。改了的页面：[开始做一个游戏](v0.3-zh-Getting-Started)。
+  Fixes for Windows: the files `alia new` writes are always UTF-8 (they were in the system encoding, so runs failed with a SyntaxError on Windows); `alia run` on a project with cart art (`[art]`) renders it the first time and reuses it after; on Windows, make the environment with `py -3.13 -m venv`. Changed page: [Getting started](v0.3-en-Getting-Started).
 - **v0.3.1**：游戏、测试和工具都在 Alia Pad 的运行时镜像里运行，电脑上只要 Docker：`alia run` 就是模拟器（`--sim` 去掉了），`alia test`、`alia exec` 也在镜像里，打包在镜像里，不再需要电脑上的 Python 3.13、SDL3、`.venv`。改了的页面：[开始做一个游戏](v0.3-zh-Getting-Started)、[游戏项目和 alia 工具](v0.3-zh-Projects-and-alia)、[主循环和 Engine](v0.3-zh-API-Loop-and-Engine)（键盘）、[快速开始](v0.3-zh-API-Quick-Start)、[示例游戏](v0.3-zh-Sample-Game)。
   Games, tests and tools all run in the Alia Pad runtime image, and the PC only needs Docker: `alia run` is the simulator (`--sim` is gone), `alia test` and `alia exec` run in the image too, packing happens in the image, and the PC no longer needs Python 3.13, SDL3 or a `.venv`. Changed pages: [Getting started](v0.3-en-Getting-Started), [Game projects and the alia tool](v0.3-en-Projects-and-alia), [The loop and the Engine](v0.3-en-API-Loop-and-Engine) (keyboard), [Quick start](v0.3-en-API-Quick-Start), [The sample game](v0.3-en-Sample-Game).
 - **v0.3.0**：PC 上的键位和声音规则来自 Alia Pad 的 SDK，`alia run --sim`，编辑器补全（`alia_engine.pyi`）。
